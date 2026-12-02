@@ -1,0 +1,7 @@
+Python 3.13.5
+numpy 2.3.5
+pandas 2.2.3
+matplotlib 3.10.8
+Input archive SHA256: 1850d7d7cd1504d89cfaafd77afae77daa4e0090f45e4fdc31d81b8e046363b8
+Verified original archive MD5 entries: 46
+Recomputed numerical entries: 2625

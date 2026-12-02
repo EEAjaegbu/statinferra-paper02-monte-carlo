@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this research package, please cite the accompanying manuscript."
+title: "StatInferra Paper 02: Comparative Monte Carlo Investigation of Distributional Properties"
+authors:
+  - family-names: Ajaegbu
+    given-names: Ebuka Emmanuel
+    orcid: "https://orcid.org/0009-0000-8244-5633"
+    affiliation: "Independent Researcher, Lagos, Nigeria"
+version: "0.2"
+type: software
+keywords:
+  - Monte Carlo simulation
+  - statistical estimation
+  - probability distributions
+  - reproducible research
+  - heavy tails
+preferred-citation:
+  type: unpublished
+  title: "An Empirical Assessment of Distributional Properties Using Monte Carlo Simulation: A Comparative Investigation of Estimator Accuracy, Convergence and Stability"
+  authors:
+    - family-names: Ajaegbu
+      given-names: Ebuka Emmanuel
+      orcid: "https://orcid.org/0009-0000-8244-5633"
+  year: 2026
+  notes: "Manuscript version 0.2; DOI pending."
