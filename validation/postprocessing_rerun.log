@@ -1,0 +1,23 @@
+checks 2625 manifest 46 plots 8
+mean RMSE ratio min max 0.9504368794723609 1.04492822720032
+mean SE ratio 0.950862238724475 1.0447297851407868
+variance ratios min    0.960232
+max    1.056201
+dtype: float64
+outside 207 10
+kurtosis       Model  Kurtosis  Exact_Standardised_RMSE  Standardised_RMSE_Finite_Run
+     Normal  3.000000                 0.142134                      0.139807
+  Bernoulli  6.469697                 0.234305                      0.236781
+   Binomial  3.173485                 0.148111                      0.149462
+    Poisson  3.200000                 0.149003                      0.146232
+  Geometric  9.050000                 0.284081                      0.278783
+    Uniform  1.800000                 0.090565                      0.093279
+Exponential  9.000000                 0.283200                      0.290191
+      Gamma  6.000000                 0.224058                      0.233285
+quantile bias       Model Estimator      Bias  Theory_Bias  MCSE_Bias
+     Normal    Median  0.002207     0.000000   0.078940
+     Normal      Q025  1.559723     1.645872   0.148509
+     Normal      Q975 -1.639265    -1.645872   0.149722
+Exponential    Median  0.014888     0.025125   0.015349
+Exponential      Q025  0.050263     0.049421   0.002954
+Exponential      Q975 -0.779388    -0.799176   0.088337

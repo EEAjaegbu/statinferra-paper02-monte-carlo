@@ -1,0 +1,301 @@
+"Model","B","Estimator","Theory_Expected","Theory_Bias","Theory_Variance","Theory_SE","Theory_MSE","Asymptotic_SE","Theory_Hit_Probability","Discrete_Omitted_Tail","Numerical_Integration_Abs_Error","Reference_Method","Estimator_Moment_Order_Limit"
+"Normal",100,"Mean",500,0,4,2,4,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",100,"Variance",400,0,3232.32323232323,56.8535243614961,3232.32323232323,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",100,"SD",19.9495595214244,-0.0504404785755739,2.01507490114397,1.41953333921538,2.0176191430229,NA,NA,NA,NA,"Exact Normal chi-distribution moments",Inf
+"Normal",100,"Median",500,0,NA,NA,NA,2.506628274631,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Normal",100,"Q025",462.446592066044,1.64587175684471,NA,NA,NA,5.3426217294554,NA,NA,4.12210549427527e-07,"Numerical type-7 expectation; asymptotic SE",Inf
+"Normal",100,"Q975",537.553407933959,-1.64587175684198,NA,NA,NA,5.3426217294554,NA,NA,4.12202010124928e-07,"Numerical type-7 expectation; asymptotic SE",Inf
+"Normal",500,"Mean",500,0,0.8,0.894427190999916,0.8,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",500,"Variance",400,0,641.282565130261,25.3235575133167,641.282565130261,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",500,"SD",19.9899824762336,-0.0100175237664075,0.400600599873835,0.632930169824314,0.400700950656245,NA,NA,NA,NA,"Exact Normal chi-distribution moments",Inf
+"Normal",500,"Median",500,0,NA,NA,NA,1.12099824327959,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Normal",500,"Q025",461.161456720627,0.360736411428036,NA,NA,NA,2.38929307302595,NA,NA,2.14230988149211e-07,"Numerical type-7 expectation; asymptotic SE",Inf
+"Normal",500,"Q975",538.838543279373,-0.360736411428206,NA,NA,NA,2.38929307302595,NA,NA,2.1423122689157e-07,"Numerical type-7 expectation; asymptotic SE",Inf
+"Normal",1000,"Mean",500,0,0.4,0.632455532033676,0.4,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",1000,"Variance",400,0,320.32032032032,17.8974948057073,320.32032032032,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",1000,"SD",19.9949956220246,-0.00500437797537856,0.200150075216188,0.44738135322808,0.200175119015108,NA,NA,NA,NA,"Exact Normal chi-distribution moments",Inf
+"Normal",1000,"Median",500,0,NA,NA,NA,0.792665459521202,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Normal",1000,"Q025",460.984700041519,0.183979732320381,NA,NA,NA,1.68948533417869,NA,NA,1.04737526385179e-07,"Numerical type-7 expectation; asymptotic SE",Inf
+"Normal",1000,"Q975",539.015299958481,-0.183979732319699,NA,NA,NA,1.6894853341787,NA,NA,1.04734419892338e-07,"Numerical type-7 expectation; asymptotic SE",Inf
+"Normal",5000,"Mean",500,0,0.08,0.282842712474619,0.08,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",5000,"Variance",400,0,64.0128025605121,8.00080012002,64.0128025605121,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",5000,"SD",19.9989998249442,-0.00100017505581107,0.0400060018823201,0.200015004142989,0.0400070022324623,NA,NA,NA,NA,"Exact Normal chi-distribution moments",Inf
+"Normal",5000,"Median",500,0,NA,NA,NA,0.354490770181103,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Normal",5000,"Q025",460.837716273304,0.0369959641051878,NA,NA,NA,0.755560810842502,NA,NA,2.10128831668044e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Normal",5000,"Q975",539.162283726696,-0.0369959641049036,NA,NA,NA,0.755560810842502,NA,NA,2.10099898367843e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Normal",10000,"Mean",500,0,0.04,0.2,0.04,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",10000,"Variance",400,0,32.003200320032,5.65713711341983,32.003200320032,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Normal",10000,"SD",19.9994999562777,-0.000500043722265531,0.0200014988469555,0.14142665536226,0.0200017488906796,NA,NA,NA,NA,"Exact Normal chi-distribution moments",Inf
+"Normal",10000,"Median",500,0,NA,NA,NA,0.2506628274631,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Normal",10000,"Q025",460.819230820928,0.0185105117292892,NA,NA,NA,0.534262172945539,NA,NA,1.05219498891529e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Normal",10000,"Q975",539.18076917907,-0.0185105117307103,NA,NA,NA,0.53426217294554,NA,NA,1.05273983308507e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Bernoulli",100,"Mean",0.12,0,0.001056,0.0324961536185438,0.001056,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",100,"Variance",0.1056,0,0.0006121984,0.0247426433511054,0.0006121984,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",100,"SD",NA,NA,NA,NA,NA,0.038,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Bernoulli",100,"Median",2.35786317053539e-21,2.35786317053539e-21,2.35786317053539e-21,4.85578332561842e-11,2.35786317053539e-21,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",100,"Q025",2.21069608170511e-87,2.21069608170511e-87,2.21069608170511e-87,4.70180399602654e-44,2.21069608170511e-87,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",100,"Q975",0.999700527034072,-0.000299472965928117,0.000299383281870795,0.0173026957977881,0.000299472965928117,NA,0.999700527034072,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",500,"Mean",0.12,0,0.0002112,0.014532721699668,0.0002112,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",500,"Variance",0.1056,0,0.000122078509659319,0.0110489144108966,0.000122078509659319,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",500,"SD",NA,NA,NA,NA,NA,0.0169941166289984,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Bernoulli",500,"Median",1.50990718335387e-96,1.50990718335387e-96,1.50990718335387e-96,1.22878280560638e-48,1.50990718335387e-96,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",500,"Q025",0,0,0,0,0,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",500,"Q975",0.999999999999996,-3.90582849544867e-15,3.90582849544865e-15,6.24966278726193e-08,3.90582849544867e-15,NA,0.999999999999996,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",1000,"Mean",0.12,0,0.0001056,0.0102761860629321,0.0001056,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",1000,"Variance",0.1056,0,6.1016885045045e-05,0.00781133055535643,6.1016885045045e-05,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",1000,"SD",NA,NA,NA,NA,NA,0.0120166551086398,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Bernoulli",1000,"Median",2.88957574360077e-190,2.88957574360077e-190,2.88957574360077e-190,1.69987521412625e-95,2.88957574360077e-190,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",1000,"Q025",0,0,0,0,0,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",1000,"Q975",1,-4.14529197106392e-28,4.14529197106392e-28,2.03599901057538e-14,4.14529197106392e-28,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",5000,"Mean",0.12,0,2.112e-05,0.00459565011723042,2.112e-05,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",5000,"Variance",0.1056,0,1.21998042872575e-05,0.00349282182300464,1.21998042872575e-05,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",5000,"SD",NA,NA,NA,NA,NA,0.00537401153701776,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Bernoulli",5000,"Median",0,0,0,0,0,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",5000,"Q025",0,0,0,0,0,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",5000,"Q975",1,-5.73580687625935e-134,5.73580687625935e-134,2.39495446225171e-67,5.73580687625935e-134,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",10000,"Mean",0.12,0,1.056e-05,0.00324961536185438,1.056e-05,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",10000,"Variance",0.1056,0,6.09967904950495e-06,0.0024697528316625,6.09967904950495e-06,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Bernoulli",10000,"SD",NA,NA,NA,NA,NA,0.0038,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Bernoulli",10000,"Median",0,0,0,0,0,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",10000,"Q025",0,0,0,0,0,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Bernoulli",10000,"Q975",1,-5.23611656248929e-266,5.23611656248929e-266,2.28825622745559e-133,5.23611656248929e-266,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Binomial",100,"Mean",2.4,0,0.02112,0.14532721699668,0.02112,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",100,"Variance",2.112,0,0.097850368,0.312810434608566,0.097850368,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",100,"SD",NA,NA,NA,NA,NA,0.107126093926737,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Binomial",100,"Median",2.08519217056767,0.0851921705676675,0.0779489800519903,0.27919344557491,0.0852066859780208,NA,0.914793314188669,0,NA,"Exact discrete order statistic",Inf
+"Binomial",100,"Q025",0.0138396024058466,0.0138396024058466,0.0136480678137048,0.11682494516885,0.0138396024084567,NA,0.986160397595458,0,NA,"Exact discrete order statistic",Inf
+"Binomial",100,"Q975",5.50544732225181,-0.494552677748194,0.329435146358171,0.57396441210076,0.57401749742608,NA,0.454073030505693,0,NA,"Exact discrete order statistic",Inf
+"Binomial",500,"Mean",2.4,0,0.004224,0.0649923072370877,0.004224,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",500,"Variance",2.112,0,0.0194256054637275,0.139375770719761,0.0194256054637275,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",500,"SD",NA,NA,NA,NA,NA,0.0479082456368421,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Binomial",500,"Median",2.00198289099556,0.00198289099556486,0.00197895913886457,0.0444854935778459,0.00198289099556486,NA,0.998017109004435,0,NA,"Exact discrete order statistic",Inf
+"Binomial",500,"Q025",2.28403990581206e-07,2.28403990581206e-07,2.28403938412823e-07,0.000477916246232353,2.28403990581206e-07,NA,0.999999771596009,0,NA,"Exact discrete order statistic",Inf
+"Binomial",500,"Q975",5.53941832675496,-0.460581673245041,0.248535043105816,0.498532890696106,0.460670520835017,NA,0.539329572971095,0,NA,"Exact discrete order statistic",Inf
+"Binomial",1000,"Mean",2.4,0,0.002112,0.0459565011723042,0.002112,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",1000,"Variance",2.112,0,0.00970385481801802,0.0985081459475206,0.00970385481801802,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",1000,"SD",NA,NA,NA,NA,NA,0.0338762453645619,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Binomial",1000,"Median",2.00002655446357,2.65544635715414e-05,2.65537584320059e-05,0.00515303390557503,2.65544635715414e-05,NA,0.999973445536428,0,NA,"Exact discrete order statistic",Inf
+"Binomial",1000,"Q025",2.30966137568073e-13,2.30966137568073e-13,2.3096613756802e-13,4.80589364809522e-07,2.30966137568073e-13,NA,0.999999999999769,0,NA,"Exact discrete order statistic",Inf
+"Binomial",1000,"Q975",5.52857243070476,-0.471427569295244,0.249183635803891,0.499182968263032,0.471427588895513,NA,0.528572411104535,0,NA,"Exact discrete order statistic",Inf
+"Binomial",5000,"Mean",2.4,0,0.0004224,0.0205523721258642,0.0004224,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",5000,"Variance",2.112,0,0.00193934187490298,0.0440379594770577,0.00193934187490298,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",5000,"SD",NA,NA,NA,NA,NA,0.0151499174915245,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Binomial",5000,"Median",2,1.37055006649629e-19,1.37055006649629e-19,3.70209409185706e-10,1.37055006649629e-19,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Binomial",5000,"Q025",2.14359032215695e-58,2.14359032215695e-58,2.14359032215695e-58,1.46410051641168e-29,2.14359032215695e-58,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Binomial",5000,"Q975",5.65402288432902,-0.345977115670976,0.226276951102968,0.475685769287844,0.345977115670976,NA,0.654022884329024,0,NA,"Exact discrete order statistic",Inf
+"Binomial",10000,"Mean",2.4,0,0.0002112,0.014532721699668,0.0002112,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",10000,"Variance",2.112,0,0.00096958169980198,0.0311381068756914,0.00096958169980198,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Binomial",10000,"SD",NA,NA,NA,NA,NA,0.0107126093926737,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Binomial",10000,"Median",2,3.4727682085245e-37,3.4727682085245e-37,5.89301977641726e-19,3.4727682085245e-37,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Binomial",10000,"Q025",2.06813627190757e-114,2.06813627190757e-114,2.06813627190757e-114,1.43810162085562e-57,2.06813627190757e-114,NA,1,0,NA,"Exact discrete order statistic",Inf
+"Binomial",10000,"Q975",5.726447298874,-0.273552701126002,0.19872162083267,0.445782032873321,0.273552701126002,NA,0.726447298873998,0,NA,"Exact discrete order statistic",Inf
+"Poisson",100,"Mean",5,0,0.05,0.223606797749979,0.05,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",100,"Variance",5,0,0.555050505050505,0.745017117286915,0.555050505050505,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",100,"SD",NA,NA,NA,NA,NA,0.16583123951777,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Poisson",100,"Median",4.87074413583063,-0.129255864169374,0.126536186615982,0.355719252523647,0.143243265038154,NA,0.856758138172752,2.48242564132342e-19,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",100,"Q025",1.19556089263216,0.195560892632164,0.218722739407887,0.46767802963993,0.256966802134976,NA,0.743606290218964,1.89908759352414e-22,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",100,"Q975",9.76743529655925,-0.232564703440754,0.633401528922852,0.795865270584697,0.687487870209338,NA,0.462374936960829,6.65216075236878e-15,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",500,"Mean",5,0,0.01,0.1,0.01,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",500,"Variance",5,0,0.110200400801603,0.331964457136006,0.110200400801603,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",500,"SD",NA,NA,NA,NA,NA,0.0741619848709566,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Poisson",500,"Median",4.9956966215543,-0.00430337844569725,0.00428497185465709,0.0654596964143365,0.00430349092070399,NA,0.995696509079296,1.97009390835154e-37,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",500,"Q025",1.03268331563384,0.0326833156338392,0.0317106754357145,0.178074915234332,0.0327788745565357,NA,0.967221125443464,4.59967257545441e-16,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",500,"Q975",9.82776911693183,-0.172230883068169,0.187342075954427,0.432830308497946,0.217005553036868,NA,0.783032947325965,1.14033936469299e-16,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",1000,"Mean",5,0,0.005,0.0707106781186548,0.005,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",1000,"Variance",5,0,0.05505005005005,0.234627470791572,0.05505005005005,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",1000,"SD",NA,NA,NA,NA,NA,0.0524404424085076,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Poisson",1000,"Median",4.99991025208592,-8.97479140815773e-05,8.97398593934953e-05,0.00947311244488818,8.97479140815773e-05,NA,0.999910252085878,4.0332788578583e-14,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",1000,"Q025",1.0032076517165,0.00320765171649598,0.00319745287015823,0.056546024353249,0.00320774189969257,NA,0.996792258100307,1.07920960057735e-30,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",1000,"Q975",9.87685945298666,-0.123140547013336,0.111600897242613,0.334067204679857,0.126764491561357,NA,0.87323551091036,2.30516738271319e-20,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",5000,"Mean",5,0,0.001,0.0316227766016838,0.001,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",5000,"Variance",5,0,0.01100200040008,0.104890420916688,0.01100200040008,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",5000,"SD",NA,NA,NA,NA,NA,0.0234520787991171,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Poisson",5000,"Median",5,-1.70172392049168e-17,1.70172392049168e-17,4.12519565656186e-09,1.70172392049168e-17,NA,1,1.74263151103003e-62,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",5000,"Q025",1.00000000114701,1.14701347241757e-09,1.14701347110193e-09,3.38675873233086e-05,1.14701347241757e-09,NA,0.999999998852987,7.10771299404988e-144,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",5000,"Q975",9.99743451985654,-0.00256548014345666,0.00255889890246636,0.0505855602169864,0.00256548059083283,NA,0.997434519409167,2.2397287563433e-43,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",10000,"Mean",5,0,5e-04,0.0223606797749979,5e-04,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",10000,"Variance",5,0,0.005500500050005,0.0741653561307771,0.005500500050005,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Poisson",10000,"SD",NA,NA,NA,NA,NA,0.016583123951777,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Poisson",10000,"Median",5,-3.93023162605927e-33,3.93023162605927e-33,6.26915594482963e-17,3.93023162605927e-33,NA,1,1.15715898496925e-122,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",10000,"Q025",1,-5.81125696047728e-66,5.81125696047728e-66,2.41065488207609e-33,5.81125696047728e-66,NA,1,1.73554822320944e-17,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Poisson",10000,"Q975",9.99996805513622,-3.19448637808028e-05,3.19438433064808e-05,0.00565188847257984,3.19448637808028e-05,NA,0.999968055136219,8.75969572858098e-19,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",100,"Mean",4,0,0.2,0.447213595499958,0.2,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",100,"Variance",20,0,32.2808080808081,5.68162019857083,32.2808080808081,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",100,"SD",NA,NA,NA,NA,NA,0.634428877022476,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Geometric",100,"Median",2.58015948854471,-0.419840511455294,0.303659823695728,0.551053376448896,0.479925878754771,NA,0.529011136318635,4.34943495768448e-15,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",100,"Q025",6.83170939889522e-08,6.83170939889522e-08,6.83170893217269e-08,0.000261375380098675,6.83170939889522e-08,NA,0.999999931682906,6.73657643562644e-17,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",100,"Q975",16.0246877891916,0.0246877891916487,7.81501361307866,2.79553458448982,7.81562310001383,NA,0.14491788505579,7.81075059966269e-14,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",500,"Mean",4,0,0.04,0.2,0.04,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",500,"Variance",20,0,6.44320641282565,2.53834718130236,6.44320641282565,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",500,"SD",NA,NA,NA,NA,NA,0.283725219182222,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Geometric",500,"Median",2.6887600272554,-0.311239972744604,0.214406996004847,0.463041030584598,0.311277316638908,NA,0.688722683689555,6.19895101658431e-16,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",500,"Q025",0,0,0,0,0,NA,1,1.03334702330273e-32,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",500,"Q975",16.0347048120358,0.034704812035758,1.64900235314762,1.28413486563819,1.65020677712606,NA,0.312653940941702,9.4386780233369e-15,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",1000,"Mean",4,0,0.02,0.14142135623731,0.02,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",1000,"Variance",20,0,3.2208008008008,1.79465896504066,3.2208008008008,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",1000,"SD",NA,NA,NA,NA,NA,0.200624026477389,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Geometric",1000,"Median",2.76657812203402,-0.233421877965982,0.178936111559056,0.423008406014652,0.233421884672222,NA,0.766578115327778,8.28067509409673e-30,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",1000,"Q025",0,0,0,0,0,NA,1,5.91190151252413e-64,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",1000,"Q975",15.9446272004486,-0.055372799551417,0.850735731490665,0.922353365847746,0.853801878420827,NA,0.429692911059329,5.28352513993854e-14,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",5000,"Mean",4,0,0.004,0.0632455532033676,0.004,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",5000,"Variance",20,0,0.64403200640128,0.802516047441595,0.64403200640128,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",5000,"SD",NA,NA,NA,NA,NA,0.0897217922246318,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Geometric",5000,"Median",2.95383597146818,-0.0461640285318178,0.0440329110015313,0.209840203491922,0.0461640285318178,NA,0.953835971468182,2.09036389830857e-38,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",5000,"Q025",0,0,0,0,0,NA,1,4.65089303144359e-309,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",5000,"Q975",16.0161323538106,0.0161323538105508,0.205473482069053,0.453291828813462,0.205733734908522,NA,0.794867543507966,3.1720701690811e-15,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",10000,"Mean",4,0,0.002,0.0447213595499958,0.002,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",10000,"Variance",20,0,0.32200800080008,0.567457488099399,0.32200800080008,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Geometric",10000,"SD",NA,NA,NA,NA,NA,0.0634428877022476,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Geometric",10000,"Median",2.991585106098,-0.00841489390200166,0.00834408346261972,0.0913459548235154,0.00841489390200166,NA,0.991585106097998,1.22172576873223e-74,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",10000,"Q025",0,0,0,0,0,NA,1,0,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Geometric",10000,"Q975",16.0169284356805,0.016928435680521,0.0743274717606906,0.272630650809278,0.0746140436952802,NA,0.925386788872545,2.82273623135122e-16,NA,"Numerical discrete order statistic (truncated tail)",Inf
+"Uniform",100,"Mean",5,0,0.0833333333333333,0.288675134594813,0.0833333333333333,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",100,"Variance",8.33333333333333,0,0.569584736251403,0.754708378283561,0.569584736251403,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",100,"SD",NA,NA,NA,NA,NA,0.129099444873581,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Uniform",100,"Median",5,0,NA,NA,NA,0.5,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Uniform",100,"Q025",0.344059405943609,0.0940594059436094,NA,NA,NA,0.15612494995996,NA,NA,3.38537212152268e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Uniform",100,"Q975",9.65594059404458,-0.0940594059554165,NA,NA,NA,0.15612494995996,NA,NA,1.51959642202826e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Uniform",500,"Mean",5,0,0.0166666666666667,0.129099444873581,0.0166666666666667,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",500,"Variance",8.33333333333333,0,0.111667780004453,0.33416729343916,0.111667780004453,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",500,"SD",NA,NA,NA,NA,NA,0.0577350269189626,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Uniform",500,"Median",5,0,NA,NA,NA,0.223606797749979,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Uniform",500,"Q025",0.268962075848384,0.0189620758483838,NA,NA,NA,0.0698212002188447,NA,NA,9.04256766687261e-11,"Numerical type-7 expectation; asymptotic SE",Inf
+"Uniform",500,"Q975",9.73103792415151,-0.0189620758484885,NA,NA,NA,0.0698212002188447,NA,NA,5.92328142090537e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Uniform",1000,"Mean",5,0,0.00833333333333333,0.0912870929175277,0.00833333333333333,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",1000,"Variance",8.33333333333333,0,0.0556945834723612,0.235996998863039,0.0556945834723612,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",1000,"SD",NA,NA,NA,NA,NA,0.0408248290463863,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Uniform",1000,"Median",5,0,NA,NA,NA,0.158113883008419,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Uniform",1000,"Q025",0.259490509490588,0.00949050949058766,NA,NA,NA,0.0493710441453287,NA,NA,4.99412990129233e-11,"Numerical type-7 expectation; asymptotic SE",Inf
+"Uniform",1000,"Q975",9.7405094904954,-0.00949050950459807,NA,NA,NA,0.0493710441453288,NA,NA,1.04022682467786e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Uniform",5000,"Mean",5,0,0.00166666666666667,0.0408248290463863,0.00166666666666667,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",5000,"Variance",8.33333333333333,0,0.011116667778,0.105435609629764,0.011116667778,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",5000,"SD",NA,NA,NA,NA,NA,0.0182574185835055,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Uniform",5000,"Median",5,0,NA,NA,NA,0.0707106781186548,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Uniform",5000,"Q025",0.251899620076005,0.00189962007600492,NA,NA,NA,0.0220794021658196,NA,NA,1.03120907646304e-11,"Numerical type-7 expectation; asymptotic SE",Inf
+"Uniform",5000,"Q975",9.74810037992109,-0.00189962007891253,NA,NA,NA,0.0220794021658196,NA,NA,2.1136646655151e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Uniform",10000,"Mean",5,0,0.000833333333333333,0.0288675134594813,0.000833333333333333,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",10000,"Variance",8.33333333333333,0,0.00555694458334722,0.0745449165493343,0.00555694458334722,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Uniform",10000,"SD",NA,NA,NA,NA,NA,0.0129099444873581,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Uniform",10000,"Median",5,0,NA,NA,NA,0.05,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",Inf
+"Uniform",10000,"Q025",0.250949905009516,0.000949905009515639,NA,NA,NA,0.015612494995996,NA,NA,3.10853305596215e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Uniform",10000,"Q975",9.74905009498903,-0.000949905010967811,NA,NA,NA,0.015612494995996,NA,NA,1.05872244304805e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",100,"Mean",5,0,0.25,0.5,0.25,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",100,"Variance",25,0,50.1262626262626,7.07999029845823,50.1262626262626,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",100,"SD",NA,NA,NA,NA,NA,0.707106781186548,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Exponential",100,"Median",3.49086089655167,0.0251249937519442,NA,NA,NA,0.5,NA,NA,4.07506028921034e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",100,"Q025",0.176009994752316,0.0494209548308666,NA,NA,NA,0.0800640769025436,NA,NA,2.19563444509019e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",100,"Q975",17.6452209215341,-0.799176349035584,NA,NA,NA,3.1224989991992,NA,NA,8.94520368888152e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",500,"Mean",5,0,0.05,0.223606797749979,0.05,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",500,"Variance",25,0,10.0050100200401,3.16306971469806,10.0050100200401,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",500,"SD",NA,NA,NA,NA,NA,0.316227766016838,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Exponential",500,"Median",3.47074090279003,0.00500499999030346,NA,NA,NA,0.223606797749979,NA,NA,4.91219864784398e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",500,"Q025",0.13646329335445,0.00987425343300055,NA,NA,NA,0.0358057437019716,NA,NA,4.81357488590906e-11,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",500,"Q975",18.2653714512106,-0.179025819359115,NA,NA,NA,1.39642400437689,NA,NA,1.45012668539834e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",1000,"Mean",5,0,0.025,0.158113883008419,0.025,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",1000,"Variance",25,0,5.00125125125125,2.23634774828318,5.00125125125125,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",1000,"SD",NA,NA,NA,NA,NA,0.223606797749979,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Exponential",1000,"Median",3.46823715279924,0.0025012499995154,NA,NA,NA,0.158113883008419,NA,NA,2.45737030724058e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",1000,"Q025",0.131524958998848,0.00493591907739846,NA,NA,NA,0.0253184841770917,NA,NA,2.67209143700597e-11,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",1000,"Q975",18.3525634139872,-0.0918338565824932,NA,NA,NA,0.987420882906575,NA,NA,3.38418364442816e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",5000,"Mean",5,0,0.005,0.0707106781186548,0.005,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",5000,"Variance",25,0,1.000050010002,1.00002500468838,1.000050010002,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",5000,"SD",NA,NA,NA,NA,NA,0.1,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Exponential",5000,"Median",3.46623595280204,0.00050005000231268,NA,NA,NA,0.0707106781186548,NA,NA,1.67450520116574e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",5000,"Q025",0.127576220274296,0.000987180352846617,NA,NA,NA,0.011322770341446,NA,NA,5.51589954267406e-12,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",5000,"Q975",18.4259239204308,-0.0184733501388799,NA,NA,NA,0.441588043316392,NA,NA,2.28472991636863e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",10000,"Mean",5,0,0.0025,0.05,0.0025,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",10000,"Variance",25,0,0.500012501250125,0.707115620850031,0.500012501250125,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Exponential",10000,"SD",NA,NA,NA,NA,NA,0.0707106781186548,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Exponential",10000,"Median",3.46598591530089,0.000250012501163521,NA,NA,NA,0.05,NA,NA,8.3726647837068e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",10000,"Q025",0.127082629881464,0.000493589960014251,NA,NA,NA,0.00800640769025436,NA,NA,1.65823162839862e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Exponential",10000,"Q975",18.4351539330748,-0.00924333749486195,NA,NA,NA,0.31224989991992,NA,NA,1.14320577004889e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",100,"Mean",5,0,0.125,0.353553390593274,0.125,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",100,"Variance",12.5,0,7.84406565656566,2.80072591600207,7.84406565656566,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",100,"SD",NA,NA,NA,NA,NA,0.395284707521047,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Gamma",100,"Median",4.20880315754889,0.0129356825072398,NA,NA,NA,0.398956086844424,NA,NA,2.12050821346565e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",100,"Q025",0.698106972671956,0.0925837763120443,NA,NA,NA,0.205310753998105,NA,NA,2.83080722751627e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",100,"Q975",13.4386928519657,-0.490415625381548,NA,NA,NA,1.84146296447042,NA,NA,4.4966022016979e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",500,"Mean",5,0,0.025,0.158113883008419,0.025,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",500,"Variance",12.5,0,1.56375250501002,1.25050090164303,1.56375250501002,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",500,"SD",NA,NA,NA,NA,NA,0.176776695296637,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Gamma",500,"Median",4.19844349350597,0.00257601846432287,NA,NA,NA,0.178418586044289,NA,NA,2.52973064718276e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",500,"Q025",0.624958749180202,0.0194355528202894,NA,NA,NA,0.0918177604903001,NA,NA,6.407704644662e-11,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",500,"Q975",13.8197919262201,-0.109316551127167,NA,NA,NA,0.823527273320829,NA,NA,7.71285524336916e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",1000,"Mean",5,0,0.0125,0.111803398874989,0.0125,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",1000,"Variance",12.5,0,0.781562812812813,0.884060412422597,0.781562812812813,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",1000,"SD",NA,NA,NA,NA,NA,0.125,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Gamma",1000,"Median",4.19715478968333,0.00128731464168297,NA,NA,NA,0.126160992081632,NA,NA,4.30841895493472e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",1000,"Q025",0.615331560177424,0.00980836381751138,NA,NA,NA,0.0649249610760535,NA,NA,2.69401029262539e-11,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",1000,"Q975",13.8731059425257,-0.0560025348215092,NA,NA,NA,0.582321719457225,NA,NA,1.80980210817694e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",5000,"Mean",5,0,0.0025,0.05,0.0025,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",5000,"Variance",12.5,0,0.1562625025005,0.395300521755917,0.1562625025005,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",5000,"SD",NA,NA,NA,NA,NA,0.0559016994374947,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Gamma",5000,"Median",4.19612482684457,0.00025735180291786,NA,NA,NA,0.0564209108806683,NA,NA,8.61821281006314e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",5000,"Q025",0.607492364790429,0.00196916843051731,NA,NA,NA,0.0290353252805167,NA,NA,1.02310989125165e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",5000,"Q975",13.9178438716228,-0.0112646057244419,NA,NA,NA,0.260422189896184,NA,NA,1.22320475970383e-08,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",10000,"Mean",5,0,0.00125,0.0353553390593274,0.00125,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",10000,"Variance",12.5,0,0.0781281253125313,0.279514087860579,0.0781281253125313,NA,NA,NA,NA,"Exact mean and variance",Inf
+"Gamma",10000,"SD",NA,NA,NA,NA,NA,0.0395284707521047,NA,NA,NA,"First-order delta-method SE; exact bias not supplied",Inf
+"Gamma",10000,"Median",4.19599614399809,0.000128668956440592,NA,NA,NA,0.0398956086844424,NA,NA,4.30921076599589e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",10000,"Q025",0.606508251865532,0.000985055505620336,NA,NA,NA,0.0205310753998105,NA,NA,5.11378311918165e-10,"Numerical type-7 expectation; asymptotic SE",Inf
+"Gamma",10000,"Q975",13.9234721657435,-0.00563631160373568,NA,NA,NA,0.184146296447042,NA,NA,6.12125674592789e-09,"Numerical type-7 expectation; asymptotic SE",Inf
+"Student_t3",100,"Mean",0,0,0.03,0.173205080756888,0.03,NA,NA,NA,NA,"Exact mean and variance",3
+"Student_t3",100,"Variance",3,0,Inf,Inf,Inf,NA,NA,NA,NA,"Exact unbiasedness; infinite estimator variance and MSE",1.5
+"Student_t3",100,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Finite second moment; no regular root-B SD reference supplied",3
+"Student_t3",100,"Median",0,0,NA,NA,NA,0.136034952317566,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",150
+"Student_t3",100,"Q025",-3.0399795865875,0.142466718696209,NA,NA,NA,0.81340173327839,NA,NA,4.14667462589335e-09,"Numerical type-7 expectation; asymptotic SE",9
+"Student_t3",100,"Q975",3.03997958658733,-0.142466718696381,NA,NA,NA,0.813401733278389,NA,NA,4.14717991059634e-09,"Numerical type-7 expectation; asymptotic SE",9
+"Student_t3",500,"Mean",0,0,0.006,0.0774596669241483,0.006,NA,NA,NA,NA,"Exact mean and variance",3
+"Student_t3",500,"Variance",3,0,Inf,Inf,Inf,NA,NA,NA,NA,"Exact unbiasedness; infinite estimator variance and MSE",1.5
+"Student_t3",500,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Finite second moment; no regular root-B SD reference supplied",3
+"Student_t3",500,"Median",0,0,NA,NA,NA,0.0608366801396042,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",750
+"Student_t3",500,"Q025",-3.14911904412679,0.0333272611569191,NA,NA,NA,0.363764313725326,NA,NA,5.52028267541971e-10,"Numerical type-7 expectation; asymptotic SE",39
+"Student_t3",500,"Q975",3.14911904412681,-0.0333272611568973,NA,NA,NA,0.363764313725326,NA,NA,5.51934431491928e-10,"Numerical type-7 expectation; asymptotic SE",39
+"Student_t3",1000,"Mean",0,0,0.003,0.0547722557505166,0.003,NA,NA,NA,NA,"Exact mean and variance",3
+"Student_t3",1000,"Variance",3,0,Inf,Inf,Inf,NA,NA,NA,NA,"Exact unbiasedness; infinite estimator variance and MSE",1.5
+"Student_t3",1000,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Finite second moment; no regular root-B SD reference supplied",3
+"Student_t3",1000,"Median",0,0,NA,NA,NA,0.0430180290715911,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",1500
+"Student_t3",1000,"Q025",-3.165128770772,0.0173175345117094,NA,NA,NA,0.257220212988849,NA,NA,2.64239474745409e-10,"Numerical type-7 expectation; asymptotic SE",75
+"Student_t3",1000,"Q975",3.165128770772,-0.0173175345117125,NA,NA,NA,0.257220212988849,NA,NA,2.64267108196492e-10,"Numerical type-7 expectation; asymptotic SE",75
+"Student_t3",5000,"Mean",0,0,6e-04,0.0244948974278318,6e-04,NA,NA,NA,NA,"Exact mean and variance",3
+"Student_t3",5000,"Variance",3,0,Inf,Inf,Inf,NA,NA,NA,NA,"Exact unbiasedness; infinite estimator variance and MSE",1.5
+"Student_t3",5000,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Finite second moment; no regular root-B SD reference supplied",3
+"Student_t3",5000,"Median",0,0,NA,NA,NA,0.019238247452428,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",7500
+"Student_t3",5000,"Q025",-3.17896690879255,0.00347939649115947,NA,NA,NA,0.115032376286008,NA,NA,3.08537912996343e-09,"Numerical type-7 expectation; asymptotic SE",375
+"Student_t3",5000,"Q975",3.17896690879255,-0.00347939649116258,NA,NA,NA,0.115032376286008,NA,NA,3.08537999593738e-09,"Numerical type-7 expectation; asymptotic SE",375
+"Student_t3",10000,"Mean",0,0,3e-04,0.0173205080756888,3e-04,NA,NA,NA,NA,"Exact mean and variance",3
+"Student_t3",10000,"Variance",3,0,Inf,Inf,Inf,NA,NA,NA,NA,"Exact unbiasedness; infinite estimator variance and MSE",1.5
+"Student_t3",10000,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Finite second moment; no regular root-B SD reference supplied",3
+"Student_t3",10000,"Median",0,0,NA,NA,NA,0.0136034952317566,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",15000
+"Student_t3",10000,"Q025",-3.18070562094972,0.00174068433398755,NA,NA,NA,0.081340173327839,NA,NA,5.23507718286353e-09,"Numerical type-7 expectation; asymptotic SE",750
+"Student_t3",10000,"Q975",3.18070562094972,-0.00174068433398711,NA,NA,NA,0.0813401733278389,NA,NA,5.23508441041541e-09,"Numerical type-7 expectation; asymptotic SE",750
+"Cauchy",100,"Mean",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",100,"Variance",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",0.5
+"Cauchy",100,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",100,"Median",0,0,NA,NA,NA,0.15707963267949,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",50
+"Cauchy",100,"Q025",-13.3594535051778,-0.653248769003072,NA,NA,NA,7.96774796486943,NA,NA,1.43730463086911e-09,"Numerical type-7 expectation; asymptotic SE",3
+"Cauchy",100,"Q975",13.3594535051976,0.653248769022937,NA,NA,NA,7.96774796486941,NA,NA,1.42094789268298e-09,"Numerical type-7 expectation; asymptotic SE",3
+"Cauchy",500,"Mean",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",500,"Variance",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",0.5
+"Cauchy",500,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",500,"Median",0,0,NA,NA,NA,0.0702481473104073,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",250
+"Cauchy",500,"Q025",-12.7501233675302,-0.0439186313555044,NA,NA,NA,3.56328521540673,NA,NA,1.94359180749615e-08,"Numerical type-7 expectation; asymptotic SE",13
+"Cauchy",500,"Q975",12.7501233675302,0.0439186313555204,NA,NA,NA,3.56328521540672,NA,NA,1.94356138294437e-08,"Numerical type-7 expectation; asymptotic SE",13
+"Cauchy",1000,"Mean",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",1000,"Variance",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",0.5
+"Cauchy",1000,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",1000,"Median",0,0,NA,NA,NA,0.0496729413289805,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",500
+"Cauchy",1000,"Q025",-12.7184711392489,-0.0122664030742143,NA,NA,NA,2.51962313911586,NA,NA,7.29834441770549e-09,"Numerical type-7 expectation; asymptotic SE",25
+"Cauchy",1000,"Q975",12.7184711392489,0.0122664030742552,NA,NA,NA,2.51962313911586,NA,NA,7.29817042355306e-09,"Numerical type-7 expectation; asymptotic SE",25
+"Cauchy",5000,"Mean",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",5000,"Variance",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",0.5
+"Cauchy",5000,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",5000,"Median",0,0,NA,NA,NA,0.0222144146907918,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",2500
+"Cauchy",5000,"Q025",-12.708572318633,-0.00236758245825719,NA,NA,NA,1.1268097233489,NA,NA,1.15433897995842e-09,"Numerical type-7 expectation; asymptotic SE",125
+"Cauchy",5000,"Q975",12.708572318633,0.00236758245829449,NA,NA,NA,1.12680972334889,NA,NA,1.15415050849776e-09,"Numerical type-7 expectation; asymptotic SE",125
+"Cauchy",10000,"Mean",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",10000,"Variance",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",0.5
+"Cauchy",10000,"SD",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Undefined population target",1
+"Cauchy",10000,"Median",0,0,NA,NA,NA,0.015707963267949,NA,NA,NA,"Exact symmetry expectation; asymptotic SE",5000
+"Cauchy",10000,"Q025",-12.7073833645321,-0.00117862835738514,NA,NA,NA,0.796774796486942,NA,NA,5.62551782934406e-10,"Numerical type-7 expectation; asymptotic SE",250
+"Cauchy",10000,"Q975",12.7073833645322,0.00117862835748994,NA,NA,NA,0.796774796486941,NA,NA,5.62184254704333e-10,"Numerical type-7 expectation; asymptotic SE",250

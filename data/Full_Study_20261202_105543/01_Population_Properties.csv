@@ -1,0 +1,61 @@
+"Model","Distribution","Parameters","Family","Estimator","True_Value","Target_Defined","Error_Scale","Scale_Definition","Fourth_Central_Moment","Absolute_Moment_Order_Limit","Quantile_Type"
+"Normal","Normal","mu=500; sigma=20","Continuous","Mean",500,TRUE,20,"Population SD (variance uses SD squared)",480000,Inf,7
+"Normal","Normal","mu=500; sigma=20","Continuous","Variance",400,TRUE,400,"Population SD (variance uses SD squared)",480000,Inf,7
+"Normal","Normal","mu=500; sigma=20","Continuous","SD",20,TRUE,20,"Population SD (variance uses SD squared)",480000,Inf,7
+"Normal","Normal","mu=500; sigma=20","Continuous","Median",500,TRUE,20,"Population SD (variance uses SD squared)",480000,Inf,7
+"Normal","Normal","mu=500; sigma=20","Continuous","Q025",460.800720309199,TRUE,20,"Population SD (variance uses SD squared)",480000,Inf,7
+"Normal","Normal","mu=500; sigma=20","Continuous","Q975",539.199279690801,TRUE,20,"Population SD (variance uses SD squared)",480000,Inf,7
+"Bernoulli","Bernoulli","p=0.12","Discrete","Mean",0.12,TRUE,0.324961536185438,"Population SD (variance uses SD squared)",0.07214592,Inf,1
+"Bernoulli","Bernoulli","p=0.12","Discrete","Variance",0.1056,TRUE,0.1056,"Population SD (variance uses SD squared)",0.07214592,Inf,1
+"Bernoulli","Bernoulli","p=0.12","Discrete","SD",0.324961536185438,TRUE,0.324961536185438,"Population SD (variance uses SD squared)",0.07214592,Inf,1
+"Bernoulli","Bernoulli","p=0.12","Discrete","Median",0,TRUE,0.324961536185438,"Population SD (variance uses SD squared)",0.07214592,Inf,1
+"Bernoulli","Bernoulli","p=0.12","Discrete","Q025",0,TRUE,0.324961536185438,"Population SD (variance uses SD squared)",0.07214592,Inf,1
+"Bernoulli","Bernoulli","p=0.12","Discrete","Q975",1,TRUE,0.324961536185438,"Population SD (variance uses SD squared)",0.07214592,Inf,1
+"Binomial","Binomial","m=20; p=0.12","Discrete","Mean",2.4,TRUE,1.4532721699668,"Population SD (variance uses SD squared)",14.1554688,Inf,1
+"Binomial","Binomial","m=20; p=0.12","Discrete","Variance",2.112,TRUE,2.112,"Population SD (variance uses SD squared)",14.1554688,Inf,1
+"Binomial","Binomial","m=20; p=0.12","Discrete","SD",1.4532721699668,TRUE,1.4532721699668,"Population SD (variance uses SD squared)",14.1554688,Inf,1
+"Binomial","Binomial","m=20; p=0.12","Discrete","Median",2,TRUE,1.4532721699668,"Population SD (variance uses SD squared)",14.1554688,Inf,1
+"Binomial","Binomial","m=20; p=0.12","Discrete","Q025",0,TRUE,1.4532721699668,"Population SD (variance uses SD squared)",14.1554688,Inf,1
+"Binomial","Binomial","m=20; p=0.12","Discrete","Q975",6,TRUE,1.4532721699668,"Population SD (variance uses SD squared)",14.1554688,Inf,1
+"Poisson","Poisson","lambda=5","Discrete","Mean",5,TRUE,2.23606797749979,"Population SD (variance uses SD squared)",80,Inf,1
+"Poisson","Poisson","lambda=5","Discrete","Variance",5,TRUE,5,"Population SD (variance uses SD squared)",80,Inf,1
+"Poisson","Poisson","lambda=5","Discrete","SD",2.23606797749979,TRUE,2.23606797749979,"Population SD (variance uses SD squared)",80,Inf,1
+"Poisson","Poisson","lambda=5","Discrete","Median",5,TRUE,2.23606797749979,"Population SD (variance uses SD squared)",80,Inf,1
+"Poisson","Poisson","lambda=5","Discrete","Q025",1,TRUE,2.23606797749979,"Population SD (variance uses SD squared)",80,Inf,1
+"Poisson","Poisson","lambda=5","Discrete","Q975",10,TRUE,2.23606797749979,"Population SD (variance uses SD squared)",80,Inf,1
+"Geometric","Geometric","p=0.2; failures before success","Discrete","Mean",4,TRUE,4.47213595499958,"Population SD (variance uses SD squared)",3620,Inf,1
+"Geometric","Geometric","p=0.2; failures before success","Discrete","Variance",20,TRUE,20,"Population SD (variance uses SD squared)",3620,Inf,1
+"Geometric","Geometric","p=0.2; failures before success","Discrete","SD",4.47213595499958,TRUE,4.47213595499958,"Population SD (variance uses SD squared)",3620,Inf,1
+"Geometric","Geometric","p=0.2; failures before success","Discrete","Median",3,TRUE,4.47213595499958,"Population SD (variance uses SD squared)",3620,Inf,1
+"Geometric","Geometric","p=0.2; failures before success","Discrete","Q025",0,TRUE,4.47213595499958,"Population SD (variance uses SD squared)",3620,Inf,1
+"Geometric","Geometric","p=0.2; failures before success","Discrete","Q975",16,TRUE,4.47213595499958,"Population SD (variance uses SD squared)",3620,Inf,1
+"Uniform","Uniform","min=0; max=10","Continuous","Mean",5,TRUE,2.88675134594813,"Population SD (variance uses SD squared)",125,Inf,7
+"Uniform","Uniform","min=0; max=10","Continuous","Variance",8.33333333333333,TRUE,8.33333333333334,"Population SD (variance uses SD squared)",125,Inf,7
+"Uniform","Uniform","min=0; max=10","Continuous","SD",2.88675134594813,TRUE,2.88675134594813,"Population SD (variance uses SD squared)",125,Inf,7
+"Uniform","Uniform","min=0; max=10","Continuous","Median",5,TRUE,2.88675134594813,"Population SD (variance uses SD squared)",125,Inf,7
+"Uniform","Uniform","min=0; max=10","Continuous","Q025",0.25,TRUE,2.88675134594813,"Population SD (variance uses SD squared)",125,Inf,7
+"Uniform","Uniform","min=0; max=10","Continuous","Q975",9.75,TRUE,2.88675134594813,"Population SD (variance uses SD squared)",125,Inf,7
+"Exponential","Exponential","rate=0.2","Continuous","Mean",5,TRUE,5,"Population SD (variance uses SD squared)",5625,Inf,7
+"Exponential","Exponential","rate=0.2","Continuous","Variance",25,TRUE,25,"Population SD (variance uses SD squared)",5625,Inf,7
+"Exponential","Exponential","rate=0.2","Continuous","SD",5,TRUE,5,"Population SD (variance uses SD squared)",5625,Inf,7
+"Exponential","Exponential","rate=0.2","Continuous","Median",3.46573590279973,TRUE,5,"Population SD (variance uses SD squared)",5625,Inf,7
+"Exponential","Exponential","rate=0.2","Continuous","Q025",0.126589039921449,TRUE,5,"Population SD (variance uses SD squared)",5625,Inf,7
+"Exponential","Exponential","rate=0.2","Continuous","Q975",18.4443972705697,TRUE,5,"Population SD (variance uses SD squared)",5625,Inf,7
+"Gamma","Gamma","shape=2; rate=0.4","Continuous","Mean",5,TRUE,3.53553390593274,"Population SD (variance uses SD squared)",937.5,Inf,7
+"Gamma","Gamma","shape=2; rate=0.4","Continuous","Variance",12.5,TRUE,12.5,"Population SD (variance uses SD squared)",937.5,Inf,7
+"Gamma","Gamma","shape=2; rate=0.4","Continuous","SD",3.53553390593274,TRUE,3.53553390593274,"Population SD (variance uses SD squared)",937.5,Inf,7
+"Gamma","Gamma","shape=2; rate=0.4","Continuous","Median",4.19586747504165,TRUE,3.53553390593274,"Population SD (variance uses SD squared)",937.5,Inf,7
+"Gamma","Gamma","shape=2; rate=0.4","Continuous","Q025",0.605523196359912,TRUE,3.53553390593274,"Population SD (variance uses SD squared)",937.5,Inf,7
+"Gamma","Gamma","shape=2; rate=0.4","Continuous","Q975",13.9291084773472,TRUE,3.53553390593274,"Population SD (variance uses SD squared)",937.5,Inf,7
+"Student_t3","Student t (df=3)","df=3","Continuous","Mean",0,TRUE,1.73205080756888,"Population SD (variance uses SD squared)",Inf,3,7
+"Student_t3","Student t (df=3)","df=3","Continuous","Variance",3,TRUE,3,"Population SD (variance uses SD squared)",Inf,3,7
+"Student_t3","Student t (df=3)","df=3","Continuous","SD",1.73205080756888,TRUE,1.73205080756888,"Population SD (variance uses SD squared)",Inf,3,7
+"Student_t3","Student t (df=3)","df=3","Continuous","Median",0,TRUE,1.73205080756888,"Population SD (variance uses SD squared)",Inf,3,7
+"Student_t3","Student t (df=3)","df=3","Continuous","Q025",-3.18244630528371,TRUE,1.73205080756888,"Population SD (variance uses SD squared)",Inf,3,7
+"Student_t3","Student t (df=3)","df=3","Continuous","Q975",3.18244630528371,TRUE,1.73205080756888,"Population SD (variance uses SD squared)",Inf,3,7
+"Cauchy","Cauchy","location=0; scale=1","Continuous","Mean",NA,FALSE,NA,"Half IQR for quantiles only",NA,1,7
+"Cauchy","Cauchy","location=0; scale=1","Continuous","Variance",NA,FALSE,NA,"Half IQR for quantiles only",NA,1,7
+"Cauchy","Cauchy","location=0; scale=1","Continuous","SD",NA,FALSE,NA,"Half IQR for quantiles only",NA,1,7
+"Cauchy","Cauchy","location=0; scale=1","Continuous","Median",0,TRUE,1,"Half IQR for quantiles only",NA,1,7
+"Cauchy","Cauchy","location=0; scale=1","Continuous","Q025",-12.7062047361747,TRUE,1,"Half IQR for quantiles only",NA,1,7
+"Cauchy","Cauchy","location=0; scale=1","Continuous","Q975",12.7062047361747,TRUE,1,"Half IQR for quantiles only",NA,1,7

@@ -1,0 +1,8 @@
+Model,B,Count,Estimators
+Binomial,100,1,Median
+Exponential,1000,1,Q975
+Normal,1000,2,"Mean, Q975"
+Normal,10000,1,Q975
+Student_t3,500,2,"Mean, Median"
+Student_t3,5000,1,Q975
+Uniform,10000,2,"Mean, Median"
